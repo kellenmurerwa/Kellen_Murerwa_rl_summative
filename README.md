@@ -1,6 +1,6 @@
 # Smart Crop Management - Reinforcement Learning Summative
 
-A reinforcement learning system for optimizing smallholder farming decisions in Nyagatare District, Rwanda. The trained agent acts as a virtual farming advisor — making daily decisions about planting, irrigation, fertilization, pest control, harvesting, and selling — designed to power a USSD-based agricultural advisory system accessible via basic feature phones.
+A reinforcement learning system for optimizing smallholder farming decisions in Nyagatare District, Rwanda. The trained agent acts as a virtual farming advisor, making daily decisions about planting, irrigation, fertilization, pest control, harvesting, and selling designed to power a USSD-based agricultural advisory system accessible via basic feature phones.
 
 ## Project Structure
 
